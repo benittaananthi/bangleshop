@@ -15,10 +15,10 @@ $result = $conn->query("SELECT * FROM products");
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bangle Shop</title>
 
-    <!-- Bootstrap CSS -->
+   
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Bootstrap Icons -->
+   
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <style>
@@ -101,7 +101,6 @@ $result = $conn->query("SELECT * FROM products");
 
 <body>
 
-<!-- Navbar -->
 <nav class="navbar navbar-expand-lg">
     <div class="container">
         <a class="navbar-brand" href="#">
@@ -136,13 +135,13 @@ $result = $conn->query("SELECT * FROM products");
     </div>
 </nav>
 
-<!-- Title -->
+
 <div class="container">
     <h1 class="welcome-title">
         🌸 Latest Bangles Collection 🌸
     </h1>
 
-    <!-- Product Section -->
+
     <div class="row g-4">
 
         <?php while($row = $result->fetch_assoc()) { ?>
@@ -183,12 +182,12 @@ $result = $conn->query("SELECT * FROM products");
     </div>
 </div>
 
-<!-- Footer -->
+
 <footer>
     <p>© 2026 Bangle Shop | Designed with ❤️</p>
 </footer>
 
-<!-- Bootstrap JS -->
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>

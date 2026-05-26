@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Checkout - Bangle Shop</title>
 
-    <!-- Bootstrap CSS -->
+    
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Bootstrap Icons -->
+
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <style>
@@ -81,7 +81,7 @@
 </head>
 <body>
 
-<!-- Navbar -->
+
 <nav class="navbar navbar-expand-lg">
     <div class="container">
 
@@ -102,19 +102,19 @@
     </div>
 </nav>
 
-<!-- Checkout Section -->
+
 <div class="container">
 
     <div class="row justify-content-center align-items-center">
 
-        <!-- Left Side Image -->
+      
         <div class="col-lg-5 mt-5">
             <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?q=80&w=1000&auto=format&fit=crop"
                  class="checkout-image"
                  alt="Bangles">
         </div>
 
-        <!-- Checkout Form -->
+      
         <div class="col-lg-6">
 
             <div class="checkout-box">
@@ -125,7 +125,7 @@
 
                 <form method="post" action="order.php">
 
-                    <!-- Name -->
+                    
                     <div class="mb-3">
                         <label class="form-label">
                             Full Name
@@ -138,7 +138,7 @@
                                required>
                     </div>
 
-                    <!-- Email -->
+                   
                     <div class="mb-3">
                         <label class="form-label">
                             Email Address
@@ -151,7 +151,7 @@
                                required>
                     </div>
 
-                    <!-- Phone -->
+                    
                     <div class="mb-3">
                         <label class="form-label">
                             Phone Number
@@ -164,7 +164,7 @@
                                required>
                     </div>
 
-                    <!-- Address -->
+                   
                     <div class="mb-3">
                         <label class="form-label">
                             Delivery Address
@@ -177,7 +177,7 @@
                                   required></textarea>
                     </div>
 
-                    <!-- Payment Method -->
+                  
                     <div class="mb-4">
                         <label class="form-label">
                             Payment Method
@@ -192,7 +192,7 @@
                         </select>
                     </div>
 
-                    <!-- Submit Button -->
+                    
                     <div class="text-center">
 
                         <button type="submit" class="btn-order">
@@ -212,7 +212,7 @@
 
 </div>
 
-<!-- Bootstrap JS -->
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>

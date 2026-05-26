@@ -1,6 +1,6 @@
 <?php
 session_start();
-// Simple admin authentication
+
 if(!isset($_SESSION['admin_logged_in'])) {
     if($_SERVER['REQUEST_METHOD'] == 'POST') {
         $username = $_POST['username'];
@@ -24,10 +24,10 @@ if(!isset($_SESSION['admin_logged_in'])) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Login - Bangle Shop</title>
 
-    <!-- Bootstrap CSS -->
+   
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Bootstrap Icons -->
+   
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <style>
@@ -143,10 +143,10 @@ if(!isset($_SESSION['admin_logged_in'])) {
         </div>
     <?php } ?>
 
-    <!-- Login Form -->
+    
     <form method="post">
 
-        <!-- Username -->
+       
         <div class="mb-3">
             <label class="form-label">
                 Username
@@ -167,7 +167,7 @@ if(!isset($_SESSION['admin_logged_in'])) {
             </div>
         </div>
 
-        <!-- Password -->
+        
         <div class="mb-4">
             <label class="form-label">
                 Password
@@ -188,7 +188,7 @@ if(!isset($_SESSION['admin_logged_in'])) {
             </div>
         </div>
 
-        <!-- Button -->
+        
         <button type="submit" class="btn-login">
             <i class="bi bi-box-arrow-in-right"></i>
             Login
@@ -196,14 +196,13 @@ if(!isset($_SESSION['admin_logged_in'])) {
 
     </form>
 
-    <!-- Footer -->
+    
     <div class="footer-text">
         © 2026 Bangle Shop Admin Panel
     </div>
 
 </div>
 
-<!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
@@ -219,7 +218,7 @@ if(!isset($_SESSION['admin_logged_in'])) {
 $conn = new mysqli("localhost", "root", "Beni@", "bangleshop");
 $result = $conn->query("SELECT * FROM products");
 
-// Handle product deletion
+
 if(isset($_GET['delete'])) {
     $id = intval($_GET['delete']);
     $conn->query("DELETE FROM products WHERE id=$id");
@@ -227,7 +226,7 @@ if(isset($_GET['delete'])) {
     exit();
 }
 
-// Handle product addition
+
 if($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['add_product'])) {
     $name = $_POST['name'];
     $description = $_POST['description'];

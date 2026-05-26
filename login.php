@@ -139,27 +139,27 @@ if($_SERVER['REQUEST_METHOD'] == 'POST') {
 
 <div class="login-card">
 
-    <!-- Icon -->
+   
     <div class="login-icon">
         <i class="bi bi-person-circle"></i>
     </div>
 
-    <!-- Title -->
+   
     <h2 class="login-title">
         User Login
     </h2>
 
-    <!-- Error Message -->
+   
     <?php if(isset($error)) { ?>
         <div class="error-box">
             <?php echo $error; ?>
         </div>
     <?php } ?>
 
-    <!-- Login Form -->
+    
     <form method="post">
 
-        <!-- Username -->
+       
         <div class="mb-3">
 
             <label class="form-label">
@@ -182,7 +182,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST') {
 
         </div>
 
-        <!-- Password -->
+       
         <div class="mb-4">
 
             <label class="form-label">
@@ -205,7 +205,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST') {
 
         </div>
 
-        <!-- Login Button -->
+        
         <button type="submit" class="btn-login">
             <i class="bi bi-box-arrow-in-right"></i>
             Login
@@ -213,7 +213,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST') {
 
     </form>
 
-    <!-- Register Link -->
+    
     <div class="register-link">
         Don't have an account?
         <a href="register.php">Register</a>
@@ -221,7 +221,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST') {
 
 </div>
 
-<!-- Bootstrap JS -->
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>

@@ -85,7 +85,6 @@ foreach($cart as $id => $qty) {
     $total += $product['price'] * $qty;
 }
 
-// Save order to database (create orders and order_items tables first)
 $conn->query("CREATE TABLE IF NOT EXISTS orders (
     id INT AUTO_INCREMENT PRIMARY KEY,
     name VARCHAR(100),

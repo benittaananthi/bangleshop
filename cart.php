@@ -255,7 +255,7 @@ if(isset($_GET['action']) && $_GET['action'] == "add"){
 
 </div>
 
-<!-- Bootstrap JS -->
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
@@ -264,7 +264,6 @@ if(isset($_GET['action']) && $_GET['action'] == "add"){
 
 <?php
 
-// session_start();
 
 if(!isset($_SESSION['user_id'])) {
     header('Location: login.php');
@@ -273,13 +272,13 @@ if(!isset($_SESSION['user_id'])) {
 
 $conn = new mysqli("localhost", "root", "Beni@", "bangleshop");
 
-/* ADD TO CART */
+
 if(isset($_GET['action']) && $_GET['action'] == "add"){
     $id = $_GET['id'];
     $_SESSION['cart'][$id] = ($_SESSION['cart'][$id] ?? 0) + 1;
 }
 
-/* REMOVE ITEM */
+
 if(isset($_GET['action']) && $_GET['action'] == "remove"){
     $id = $_GET['id'];
 
@@ -288,7 +287,7 @@ if(isset($_GET['action']) && $_GET['action'] == "remove"){
     }
 }
 
-/* INCREASE QUANTITY */
+
 if(isset($_GET['action']) && $_GET['action'] == "increase"){
     $id = $_GET['id'];
 
@@ -297,7 +296,7 @@ if(isset($_GET['action']) && $_GET['action'] == "increase"){
     }
 }
 
-/* DECREASE QUANTITY */
+
 if(isset($_GET['action']) && $_GET['action'] == "decrease"){
     $id = $_GET['id'];
 
